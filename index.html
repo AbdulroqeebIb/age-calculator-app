@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <form>
+        <div class="month-groups">
+          <div class="month-group">
+            <label for="day">D a y</label>
+            <input maxlength="2" type="text" placeholder="DD" />
+            <p></p>
+          </div>
+
+          <div class="month-group">
+            <label for="month">M o n t h</label>
+            <input maxlength="2" type="text" placeholder="MM" />
+            <p></p>
+          </div>
+
+          <div class="month-group">
+            <label for="year">Year</label>
+            <input minlength="4" maxlength="4" type="text" placeholder="YYYY" />
+            <p></p>
+          </div>
+        </div>
+
+        <div class="submit-group">
+          <hr />
+          <button type="submit" class="submit-button">
+            <img src="./assets/images/icon-arrow.svg" alt="" />
+          </button>
+        </div>
+      </form>
+
+      <section class="result-group">
+        <h2 class="result-year"><span>--</span> years</h2>
+        <h2 class="result-month"><span>--</span> month</h2>
+        <h2 class="result-day"><span>--</span> days</h2>
+      </section>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
